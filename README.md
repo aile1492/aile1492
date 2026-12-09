@@ -11,9 +11,9 @@
 ## 핵심 성과 요약
 
 - **무인 실기기 회귀 QA 자동화 (Tool + AI 하이브리드)**: 앱 무수정 ADB raw 캡처(중앙값 997.8ms, PNG 대비 약 4배 단축) + 0-토큰 결정론 코어 + 예산형 AI 게이트로 AI 단독 자동화 대비 작업 시간 **30% 단축** → [사례 문서](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/unattended-device-qa-automation.md)
-- **저사양 Android/Fire TV 성능·ANR 최적화 (스토어 배포 완료)**: OpenSL 오디오 스레드 분리, PCM 16MiB LRU, JS 누수 정리, ETC1 자동 토글, 초기 스크립트 분할로 메모리 **400MB → 240MB(40%↓)**, 초기 부팅(`Displayed`) **10.5~11.6초 → 6.3~7.0초(약 40%↓)** → [사례 문서](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/low-ram-mobile-tv-optimization.md)
+- **저사양 Android/Fire TV 성능·ANR 최적화 (스토어 배포 완료)**: OpenSL 오디오 스레드 분리, PCM 16MiB LRU, JS 누수 정리, ETC1 자동 토글, 초기 스크립트 분할로 메모리 **400MB → 240MB(40%↓)**, 초기 부팅(`Displayed`) **10.5–11.6초 → 6.3–7.0초(약 40%↓)** → [사례 문서](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/low-ram-mobile-tv-optimization.md)
 - **재현 가능한 QA·포팅 에이전트**: [`Game QA Agent`](https://github.com/aile1492/game-qa-agent) (10,000 보드 감사, 1,000 Run/Replay 100%, 조작 8→1회, CI 통과) 및 [Cocos Creator Porting Agent & MCP](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/cocos-porting-agent-mcp.md)
-- **단독 게임 출시**: [`Word Bloom`](https://github.com/aile1492/word-bloom) 기획~Android 빌드~[Google Play 출시](https://play.google.com/store/apps/details?id=com.wordbloom.game)
+- **단독 게임 출시**: [`Word Bloom`](https://github.com/aile1492/word-bloom) 기획 · Android 빌드 · [Google Play 출시](https://play.google.com/store/apps/details?id=com.wordbloom.game)
 
 ---
 
