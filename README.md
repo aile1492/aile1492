@@ -34,5 +34,5 @@
 
 - **AI Tooling & QA 자동화**: Python, TypeScript, Playwright, ADB, MCP, LangGraph, FastAPI, Tree-sitter, ChromaDB, GitHub Actions, Claude / Codex / Gemini 워크플로
 - **게임 클라이언트 · 서버 (8년+)**: C++, JavaScript, TypeScript, Cocos Creator, Visual Studio, Android Studio, Xcode
-- **성능 · 릴리즈**: OpenSL/PCM 오디오 최적화, Android ETC1, JS/V8 메모리 누수 분석, 번들 분할, CDN 핫업데이트
-- **게임 제작 · 보조**: Godot 4 (GDScript), Phaser 3, ComfyUI, Unreal Engine 5 공식 샘플 로그 분석(보조 프로젝트)
+- **성능 · 릴리즈**: OpenSL/PCM 오디오 최적화, Android ETC1, JS/V8 메모리 누수 분석, 번들 분할
+- **게임 제작 · 보조**: Godot 4 (GDScript), Phaser 3, ComfyUI
