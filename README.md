@@ -11,7 +11,7 @@
 ## 핵심 성과 요약
 
 - **무인 실기기 회귀 QA 자동화 (Tool + AI 하이브리드)**: 앱 무수정 ADB raw 캡처(중앙값 997.8ms, PNG 대비 약 4배 단축) + 0-토큰 결정론 코어 + 예산형 AI 게이트로 AI 단독 자동화 대비 작업 시간 **30% 단축** → [사례 문서](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/unattended-device-qa-automation.md)
-- **저사양 Android/Fire TV 성능·ANR 최적화 (스토어 배포 완료)**: OpenSL 오디오 스레드 분리, PCM 16MiB LRU, JS 누수 정리, ETC1 자동 토글, 초기 스크립트 분할로 메모리 **400MB → 240MB(40%↓)**, 첫 로비 진입 **10.5초 → 약 5초(약 52%↓)** → [사례 문서](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/low-ram-mobile-tv-optimization.md)
+- **저사양 Android/Fire TV 성능·ANR 최적화 (스토어 배포 완료)**: OpenSL 오디오 스레드 분리, PCM 16MiB LRU, JS 누수 정리, ETC1 자동 토글, 초기 스크립트 분할로 메모리 **400MB → 240MB(40%↓)**, 초기 부팅(`Displayed`) **10.5~11.6초 → 6.3~7.0초(약 40%↓)** → [사례 문서](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/low-ram-mobile-tv-optimization.md)
 - **재현 가능한 QA·포팅 에이전트**: [`Game QA Agent`](https://github.com/aile1492/game-qa-agent) (10,000 보드 감사, 1,000 Run/Replay 100%, 조작 8→1회, CI 통과) 및 [Cocos Creator Porting Agent & MCP](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/cocos-porting-agent-mcp.md)
 - **단독 게임 출시**: [`Word Bloom`](https://github.com/aile1492/word-bloom) 기획~Android 빌드~[Google Play 출시](https://play.google.com/store/apps/details?id=com.wordbloom.game)
 
@@ -24,7 +24,7 @@
 | **Game QA Agent** | 결정적 시뮬레이션·Playwright·AI Function Calling 기반 게임 QA 자동화 (CI 통과) | TypeScript, Playwright, OpenAI API, Actions | [Repo](https://github.com/aile1492/game-qa-agent) |
 | **무인 실기기 QA 자동화** | 앱 무수정 ADB raw 캡처 + 0-토큰 결정론 코어 + 예산형 AI 게이트 (작업 시간 30%↓) | Python, ADB, CV/OCR, LLM Gate | [사례](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/unattended-device-qa-automation.md) |
 | **Cocos Porting Agent & MCP** | 독립 TypeScript Agent + Cocos Creator MCP 기반 엔진 버전업·Chrome 검증 프로토타입 | TypeScript, Node.js, MCP, Chrome | [사례](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/cocos-porting-agent-mcp.md) |
-| **저사양 메모리·로딩 최적화** | C++ OpenSL/PCM LRU + JS 누수 + ETC1 + 초기 번들 분할 (400→240MB, 10.5→약 5초, 스토어 배포) | C++, JS, Android NDK, ETC1 | [사례](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/low-ram-mobile-tv-optimization.md) |
+| **저사양 메모리·로딩 최적화** | C++ OpenSL/PCM LRU + JS 누수 + ETC1 + 초기 번들 분할 (400→240MB, 10.5→6.5초, 스토어 배포) | C++, JS, Android NDK, ETC1 | [사례](https://github.com/aile1492/ai-game-dev-portfolio/blob/master/docs/projects/low-ram-mobile-tv-optimization.md) |
 | **Code Search Agent** | Tree-sitter 구조 청킹 + ChromaDB + LangGraph 기반 코드 시맨틱 검색 | Python, FastAPI, LangGraph, Next.js | [Repo](https://github.com/aile1492/code-search-agent) |
 | **Word Bloom** | Godot 4 기반 모바일 단어 퍼즐 (기획~Google Play 출시 단독 완료) | Godot 4, GDScript, ComfyUI | [Repo](https://github.com/aile1492/word-bloom) · [Store](https://play.google.com/store/apps/details?id=com.wordbloom.game) |
 
